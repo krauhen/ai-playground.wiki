@@ -18,7 +18,7 @@ Find the best solution for a longer forecast by following the possible next solu
 ## LoRA: Low Rank Rank Adaption
 - Source: 
 
-## QLoRA: Low Rank Rank Adaption with Quantization
+## QLoRA: Low Rank Adaption with Quantization
 - Source: 
 
 ## RoPE: Rotary Position Encoding
